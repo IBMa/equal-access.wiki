@@ -1,4 +1,4 @@
-Welcome to the equal-access wiki!
+# Welcome to the equal-access wiki!
 
 
 * [Submit a new issue](https://github.com/IBMa/equal-access/issues/new/choose) to the Equal Access Accessibility Checker
