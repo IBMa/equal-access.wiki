@@ -1,2 +1,2 @@
-# This is a custom footer here h1
+### This is a custom h3 footer
 with option to add content here too
