@@ -38,11 +38,17 @@ DAP_CACHED {
 /**
  * Gets the current rulesets from the checker
  * @from Panel
+ * @return rulesets for the current archive
  */
 DAP_Rulesets {
   tabId: number 
-} from Panel
+} : Rulesets
 
+/**
+ * Asks for a scan. Background fetches the current archive / policy from OPTIONS and forwards scan to the tab
+ * @from Panel
+ * @to Tab:DAP_SCAN_TAB
+ */
 DAP_SCAN {
   tabId: number
   tabURL: string
@@ -63,14 +69,27 @@ DAP_SCAN_TAB_COMPLETE {
   origin: "sub" | "main"
 }
 
+/**
+ * Performs a screenshot and returns it
+ * @from Panel
+ * @return image
+ */
 DAP_SCREENSHOT {
-}
+} : string
 
+/**
+ * @from Panel
+ * @to Tab:DELETE_DRAW_TABS_TO_CONTEXT_SCRIPTS
+ */
 DELETE_DRAW_TABS_TO_CONTEXT_SCRIPTS {
   tabId: number
   tabURL: string
 }
 
+/**
+ * @from Panel
+ * @to Tab:DRAW_TABS_TO_CONTEXT_SCRIPTS
+ */
 DRAW_TABS_TO_BACKGROUND {
   tabId: number
   tabURL: string
@@ -80,19 +99,33 @@ DRAW_TABS_TO_BACKGROUND {
   tabStopOutlines: boolean
 }
 
+/**
+ * @from Panel
+ * @to Tab:HIGHLIGHT_TABSTOP_TO_CONTEXT_SCRIPTS
+ */
 HIGHLIGHT_TABSTOP_TO_BACKGROUND {
   tabId: number,
   tabURL: string,
   tabStopId: number
 }
 
+/**
+ * Determine if the tab loaded the engine
+ * @return true if the engine was loaded
+ */
 TAB_INFO { 
   tabId: number 
-} 
+} : boolean
 ```
 
 Panel
 ```
+/**
+ * Notify the tab that the tab updated
+ *
+ * Note: Background listens to chrome events and relays this from Chrome
+ * @from Background
+ */
 TAB_UPDATED {
   tabId: number
   status?: "loading" | string
@@ -101,7 +134,7 @@ TAB_UPDATED {
 }
 
 /**
- * Triggers everything the initialize as a result of a new report
+ * Triggers everything to initialize as a result of a new report
  */
 DAP_SCAN_COMPLETE {
   tabId: number
@@ -112,10 +145,14 @@ DAP_SCAN_COMPLETE {
   origin: "sub" | "main"
 }
 
+/**
+ * Select the specified item
+ * @return
+ */
 TABSTOP_XPATH_ONCLICK {
   xpath: string
   circleNumber: number
-}
+} : string
 
 ```
 
