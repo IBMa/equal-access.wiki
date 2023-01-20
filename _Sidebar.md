@@ -1,4 +1,9 @@
-Table of contents
+## Table of contents
+* [Basic Overview](https://github.com/IBMa/equal-access/wiki)
 
-Development Notes
-* [Extension architecture](https://github.com/IBMa/equal-access/wiki/Accessibility-Checker-Extension-architecture-notes)
+## Development Notes
+* Extension
+  * [Extension architecture](https://github.com/IBMa/equal-access/wiki/Accessibility-Checker-Extension-architecture-notes)
+* Engine
+  * [Key files](https://github.com/IBMa/equal-access/wiki/Key-files)
+  * [Help style guide](https://github.com/IBMa/equal-access/wiki/Style-Guide---Checker-Help-and-Messages)
