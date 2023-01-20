@@ -1,0 +1,1 @@
+Placeholder for development notes related to the browser extensions
