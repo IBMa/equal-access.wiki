@@ -17,6 +17,12 @@ Panel
 
 Tab
 ```
+  /** Contains the last scan info */
+  reportCache {
+    report: Report
+    archiveId: string
+    policyId: string
+  }
 ```
 
 ## Events
