@@ -2,6 +2,8 @@
 * [Basic Overview](https://github.com/IBMa/equal-access/wiki)
 
 ## Development Notes
+* Releases
+  * [Release notes]
 * Extension
   * [Extension architecture](https://github.com/IBMa/equal-access/wiki/Accessibility-Checker-Extension-architecture-notes)
 * Engine
