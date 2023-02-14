@@ -3,7 +3,7 @@
 
 ## Development Notes
 * Releases
-  * [Release notes] (https://github.com/IBMa/equal-access/wiki/Release-notes)
+  * [Release notes](https://github.com/IBMa/equal-access/wiki/Release-notes)
 * Extension
   * [Extension architecture](https://github.com/IBMa/equal-access/wiki/Accessibility-Checker-Extension-architecture-notes)
 * Engine
