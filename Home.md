@@ -1,16 +1,19 @@
 # Welcome to the equal-access wiki!
 
 ## About
-The IBM Equal Access Accessibility Checker is tool that test your code for accessibility issues.
+The IBM Equal Access Accessibility Checker is a set of [automated test tools](https://www.ibm.com/able/toolkit/verify/automated) that check your web code for accessibility issues.
+- Available from the [Chrome web store](https://chrome.google.com/webstore/detail/ibm-equal-access-accessib/lkcagbfjnkomcinoddgooolagloogehp), the [Firefox browser ADD-ONS](https://addons.mozilla.org/en-US/firefox/addon/accessibility-checker/), [Karma plugin package](https://www.npmjs.com/package/karma-accessibility-checker) and [NodeJS module package](https://www.npmjs.com/package/accessibility-checker) from npmjs.com, and others. 
 
 ### Videos
-* [Intro Video](https://www.ibm.com/able/toolkit/tools#develop) A basic introduction to the Equal Access Checker and how to install it.
-* [Focus view - Demo video](https://www.ibm.com/able/toolkit/tools#develop) A demo of the ‘Focus view’ for unit testing in the Equal Access Checker.
-* [Create reports - Demo video](https://www.ibm.com/able/toolkit/tools#develop) A demo of how to create reports and scan multiple pages.
+* [Intro Video](https://www.ibm.com/able/toolkit/tools#develop) An introduction to the browser web developer tools extension and how to install it
+* [Focus view - Demo video](https://www.ibm.com/able/toolkit/tools#develop) A demo of the ‘Focus view’ for unit testing
+* [Create reports - Demo video](https://www.ibm.com/able/toolkit/tools#develop) A demo of how to create reports and scan multiple pages
 
 ### Resources
 * [Submit a new issue](https://github.com/IBMa/equal-access/issues/new/choose) to the Equal Access Accessibility Checker
-* [IBM Equal Access Toolkit](https://www.ibm.com/able/) - guidance for designers, developers, testers, and project managers
+* [IBM Equal Access Toolkit](https://www.ibm.com/able/) - guidance for product managers, designers, developers, and testers
+* [Alto Mutual](https://ibm.biz/altoromutual) - a sample banking web app for demonstration and testing
+  
 #### Slack support
-* [IBM Slack channel #accessibility-at-ibm](https://ibm-cio.slack.com/archives/accessibility-at-ibm) provides support
-* [Private Squad channel](https://ibm-cio.slack.com/archives/ibma-squad-hill2) 
+* [Internal IBM Slack channel #accessibility-at-ibm](https://ibm-cio.slack.com/archives/accessibility-at-ibm) provides support
+* [Private IBM Squad channel #ibma-squad-2](https://ibm-studios.slack.com/archives/GSGN38DQE) 
