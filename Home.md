@@ -5,9 +5,9 @@ The IBM Equal Access Accessibility Checker is a set of [automated test tools](ht
 - Available from the [Chrome web store](https://chrome.google.com/webstore/detail/ibm-equal-access-accessib/lkcagbfjnkomcinoddgooolagloogehp), the [Firefox browser ADD-ONS](https://addons.mozilla.org/en-US/firefox/addon/accessibility-checker/), [Karma plugin package](https://www.npmjs.com/package/karma-accessibility-checker) and [NodeJS module package](https://www.npmjs.com/package/accessibility-checker) from npmjs.com, and others. 
 
 ### Videos
-* [Intro Video](https://www.ibm.com/able/toolkit/tools#develop) An introduction to the browser web developer tools extension and how to install it
-* [Focus view - Demo video](https://www.ibm.com/able/toolkit/tools#develop) A demo of the ‘Focus view’ for unit testing
-* [Create reports - Demo video](https://www.ibm.com/able/toolkit/tools#develop) A demo of how to create reports and scan multiple pages
+* [Intro video](https://www.ibm.com/able/toolkit/tools#develop) - An introduction to the browser web developer tools extension and how to install it
+* [Focus view video](https://www.ibm.com/able/toolkit/tools#develop) - A demo of the ‘Focus view’ for unit testing
+* [Create reports video](https://www.ibm.com/able/toolkit/tools#develop) - A demo of how to create reports and scan multiple pages
 
 ### Resources
 * [Submit a new issue](https://github.com/IBMa/equal-access/issues/new/choose) to the Equal Access Accessibility Checker
@@ -15,5 +15,5 @@ The IBM Equal Access Accessibility Checker is a set of [automated test tools](ht
 * [Alto Mutual](https://ibm.biz/altoromutual) - a sample banking web app for demonstration and testing
   
 #### Slack support
-* [Internal IBM Slack channel #accessibility-at-ibm](https://ibm-cio.slack.com/archives/accessibility-at-ibm) provides support
-* [Private IBM Squad channel #ibma-squad-2](https://ibm-studios.slack.com/archives/GSGN38DQE) 
+* [Internal IBM Slack channel #accessibility-at-ibm](https://ibm-cio.slack.com/archives/accessibility-at-ibm) provides internal support
+* [Private IBM Squad channel #ibma-squad-2](https://ibm-studios.slack.com/archives/GSGN38DQE) for squad discussions
