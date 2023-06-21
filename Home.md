@@ -1,7 +1,7 @@
-# Welcome to the equal-access wiki!
+# Welcome to the equal-access Wiki
 
 ## About
-The IBM Equal Access Accessibility Checker is a set of [automated test tools](https://www.ibm.com/able/toolkit/verify/automated) that check your web code for accessibility issues. Available from the following stores and [NPM](https://www.npmjs.com/):
+The IBM Equal Access Accessibility Checker is a set of [automated test tools](https://www.ibm.com/able/toolkit/verify/automated) that check web code for accessibility issues. Available from the following stores and [NPM](https://www.npmjs.com/):
 - [Chrome web store](https://chrome.google.com/webstore/detail/ibm-equal-access-accessib/lkcagbfjnkomcinoddgooolagloogehp)
 - [Firefox browser ADD-ONS](https://addons.mozilla.org/en-US/firefox/addon/accessibility-checker/)
 - [Karma plugin](https://www.npmjs.com/package/karma-accessibility-checker)
