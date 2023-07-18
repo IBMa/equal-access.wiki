@@ -1,7 +1,17 @@
 # Welcome to the equal-access Wiki
 
 ## About
-The IBM Equal Access Accessibility Checker is a set of [automated test tools](https://www.ibm.com/able/toolkit/verify/automated) that check web code for accessibility issues. Available from the following stores and [NPM](https://www.npmjs.com/):
+The IBM Equal Access Accessibility Checker is a set of [automated test tools](https://www.ibm.com/able/toolkit/verify/automated) that check web code for accessibility issues. 
+
+It's an open source freely available set of tools for web **developers** and **accessibility auditors**. It utilizes a [set of rules](https://www.ibm.com/able/requirements/checker-rule-sets) and the `accessibility-checker-engine`, which detects accessibility issues for web pages and web applications. The `accessibility-checker-extension` integrates into the browser development tools, providing an integrated checking experience, a keyboard checker mode visualization, and helps users quickly identify the source of accessibility issues and try fixes.
+
+The Checker does not collect or send your web data to any servers:
+- all your web data is kept local 
+- the rules and engine are downloaded and run locally
+- no data is being used, sold, or transferred to 3rd parties
+
+### Plug-ins and packages
+The Checker is available from the following stores and [NPM](https://www.npmjs.com/) packages:
 - [Chrome web store](https://chrome.google.com/webstore/detail/ibm-equal-access-accessib/lkcagbfjnkomcinoddgooolagloogehp)
 - [Firefox browser ADD-ONS](https://addons.mozilla.org/en-US/firefox/addon/accessibility-checker/)
 - [Karma plugin](https://www.npmjs.com/package/karma-accessibility-checker)
@@ -14,11 +24,11 @@ The IBM Equal Access Accessibility Checker is a set of [automated test tools](ht
 * [Create reports video](https://www.ibm.com/able/toolkit/tools#develop) - A demo of how to create reports and scan multiple pages
 
 ### Resources
-* [Submit a Git issue](https://github.com/IBMa/equal-access/issues/new/choose) to the Equal Access Accessibility Checker
 * [IBM Equal Access Toolkit](https://www.ibm.com/able/) - guidance for product managers, designers, developers, and testers
 * [Alto Mutual](https://ibm.biz/altoromutual) - a sample banking web app for demonstration and testing
   
 #### Support
+* [**_Submit a Git issue_**](https://github.com/IBMa/equal-access/issues/new/choose)
 * [**_Quick guide_**](chrome-extension://lkcagbfjnkomcinoddgooolagloogehp/quickGuideAC.html) (available once installed)
 * [**_User guide_**](chrome-extension://lkcagbfjnkomcinoddgooolagloogehp/usingAC.html) more in-depth (available once installed)
 * [Internal IBM - Slack channel #accessibility-at-ibm](https://ibm-cio.slack.com/archives/accessibility-at-ibm) provides internal support
