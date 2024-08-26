@@ -21,21 +21,33 @@ The following format should be used for the Checker's [release notes](https://gi
 - chore(engine, extension, package): A sentence style with initial caps
 - Bump ... A sentence style with initial caps
 
+**New Contributors**
+* @ user name for new contributions made
 
-### Sample release notes from 3.1.42
 _________________________________________________________________________________________________________________
-#### What's Changed
 
-**Extension**
-- feature(extension): Add FAQ for Content Security Policies in [#1234](https://github.ibm.com/IBMa/E2E/issues/1234)
+## Sample release notes from [August 6, 2024 v3.1.72](https://github.com/IBMa/equal-access/releases/tag/3.1.74)
 
-**CI/CD Packages**
-- feature(node): Make new excel spreadsheets from CI packages in [#1219](https://github.ibm.com/IBMa/E2E/issues/1219)
-- feature(node,karma,cypress): Update the feature list and highlight multi-scan in the user documentation in [#1230](https://github.ibm.com/IBMa/E2E/issues/1230)
-- fix(node): Handle custom `cacheFolder` in achecker.yml in [#1240](https://github.ibm.com/IBMa/E2E/issues/1240)
+## What's Changed
+* Rule server update for latest Rule set deployment dated `6 August 2024` in #1969 
 
-**Rule updates**
-- newrule(text_spacing_valid): Check letter and word spacing and line height and map to ACT in [#1164](https://github.ibm.com/IBMa/E2E/issues/1164)
-- fixrule(WCAG20_Img_HasAlt): Include `aria-label` check in [#1137](https://github.ibm.com/IBMa/E2E/issues/1137)
-- fixrule(IBMA_Color_Contrast_WCAG2AA): Check transparency correctly when checking color contrast in [#1224](https://github.ibm.com/IBMa/E2E/issues/1224)
-- fixrule(WCAG20_Object_HasText): Correctly check when object has child content in [#1190](https://github.ibm.com/IBMa/E2E/issues/1190)
+### Rules and Engine
+* newrule(`svg_graphics_labelled`): Create a new rule to check the accessible name of an SVG element in https://github.com/IBMa/equal-access/pull/1909
+* fixrule(`input_haspopup_conflict`): Add additional checks and update the messages in https://github.com/IBMa/equal-access/pull/1917
+* fixrule(`input_onchange_review`): Update the input types and messages in https://github.com/IBMa/equal-access/pull/1928
+* fixrules(`meta_redirect_optional`, `aria_parent_required`, `aria_child_valid`): Map to WCAG and ACT rules to improve consistency in https://github.com/IBMa/equal-access/pull/1962
+* fixrule(all rules): Rule help Requirement matches Requirement listing rule in https://github.com/IBMa/equal-access/pull/1967
+* fixrule(`input_label_visible, input_placeholder_label_visible, input_checkboxes_grouped`): Tighten the scope of the rules and merge help in https://github.com/IBMa/equal-access/pull/1944
+* fix(engine): Update the engine to fix ARIA definition and other issues in https://github.com/IBMa/equal-access/pull/1936
+
+### Extensions (browser Dev Tools)
+* fix(extension): Update Settings screenshots and text in User and Quick Guides for v7.3 support in https://github.com/IBMa/equal-access/pull/1965
+
+### CI/CD Packages
+* fix(node): Add comments explaining value of the Jest boilerplate  in https://github.com/IBMa/equal-access/pull/1950
+
+### Chores and dependencies
+* chore(engine): Create build archive script  in https://github.com/IBMa/equal-access/pull/1966
+
+### New Contributors
+* @a-roberts made their first contribution in https://github.com/IBMa/equal-access/pull/1950
