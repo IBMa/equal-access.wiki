@@ -24,12 +24,13 @@ The Checker is available from the following stores and [NPM](https://www.npmjs.c
 * [Create reports video](https://www.ibm.com/able/toolkit/tools#develop) - A demo of how to create reports and scan multiple pages
 
 ### Resources
+* See the _**Table of contents**_ above for _**Development notes**_, such as [key files](https://github.com/IBMa/equal-access/wiki/Key-filesv), [extension architecture](https://github.com/IBMa/equal-access/wiki/Accessibility-Checker-Extension-architecture-notes), and other resources
 * [IBM Equal Access Toolkit](https://www.ibm.com/able/) - guidance for product managers, designers, developers, and testers
 * [Alto Mutual](https://ibm.biz/altoromutual) - a sample banking web app for demonstration and testing
   
 #### Support
 * [**_Submit a Git issue_**](https://github.com/IBMa/equal-access/issues/new/choose)
-* [**_Quick guide_**](chrome-extension://lkcagbfjnkomcinoddgooolagloogehp/quickGuideAC.html) (available once installed)
-* [**_User guide_**](chrome-extension://lkcagbfjnkomcinoddgooolagloogehp/usingAC.html) more in-depth (available once installed)
+* [**_Quick guide_**](https://github.com/IBMa/equal-access/blob/master/accessibility-checker-extension/src/ts/docs/QuickGuideACApp.tsx) (available to users once installed)
+* [**_User guide_**](https://github.com/IBMa/equal-access/blob/master/accessibility-checker-extension/src/ts/docs/UsingACApp.tsx) more in-depth (available to users once installed)
 * [Internal IBM - Slack channel #accessibility-at-ibm](https://ibm-cio.slack.com/archives/accessibility-at-ibm) provides internal support
 * [Private IBM - Squad channel #ibma-squad-2](https://ibm-studios.slack.com/archives/GSGN38DQE) for squad discussions
