@@ -1,5 +1,5 @@
 ## Table of contents
-* [Basic Overview](https://github.com/IBMa/equal-access/wiki)
+* [Welcome and overview](https://github.com/IBMa/equal-access/wiki)
 
 ## Development Notes
 * Releases
