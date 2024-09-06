@@ -25,10 +25,10 @@ The Checker is available as a DevTools extension and [NPM](https://www.npmjs.com
 * [Create reports video](https://www.ibm.com/able/toolkit/tools#develop) - A demo of how to create reports and scan multiple pages
 
 ### Resources
-* See the _**Table of contents**_ above for _**Development notes**_, such as [key files](https://github.com/IBMa/equal-access/wiki/Key-filesv), [extension architecture](https://github.com/IBMa/equal-access/wiki/Accessibility-Checker-Extension-architecture-notes), and other resources
-* [IBM Equal Access Toolkit](https://www.ibm.com/able/) - guidance for product managers, designers, developers, and testers
-* [Alto Mutual](https://ibm.biz/altoromutual) - a sample banking web app for demonstration and testing
-* [Checker's implementation of ACT rules](https://github.com/IBMa/equal-access/wiki/W3C-ACT-Implementation)
+* See the _**Development notes**_, such as [key files](https://github.com/IBMa/equal-access/wiki/Key-filesv), [extension architecture](https://github.com/IBMa/equal-access/wiki/Accessibility-Checker-Extension-architecture-notes), and other resources.
+* [IBM Equal Access Toolkit](https://www.ibm.com/able/) - guidance for product managers, designers, developers, and testers.
+* [Alto Mutual](https://ibm.biz/altoromutual) - a sample banking web app for demonstration and testing.
+* [Checker's implementation of ACT rules](https://github.com/IBMa/equal-access/wiki/W3C-ACT-Implementation).
   
 #### Support
 * [**_Submit a Git issue_**](https://github.com/IBMa/equal-access/issues/new/choose)
