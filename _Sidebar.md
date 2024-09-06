@@ -14,6 +14,6 @@
 ## W3C ACT Implementation
 * [Overview](https://github.com/IBMa/equal-access/wiki/W3C-ACT-Implementation#overview---accessibility-conformance-testing-act)
 * [ACT Rules](https://github.com/IBMa/equal-access/wiki/W3C-ACT-Implementation#act-rules)
-* [IBM Checker mapping to ACT]()
-* [ACT Results]()
-* [ACT Implementation report]()
+* [IBM Checker mapping to ACT](https://github.com/IBMa/equal-access/wiki/W3C-ACT-Implementation#checker-mapping-to-act)
+* [ACT Results](https://github.com/IBMa/equal-access/wiki/W3C-ACT-Implementation#act-results)
+* [ACT Implementation report](https://github.com/IBMa/equal-access/wiki/W3C-ACT-Implementation#act-implementation-report)
