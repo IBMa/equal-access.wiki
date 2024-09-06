@@ -3,24 +3,25 @@
 ## About
 The IBM Equal Access Accessibility Checker is a set of [automated test tools](https://www.ibm.com/able/toolkit/verify/automated) that check web code for accessibility issues. 
 
-It's an open source freely available set of tools for web **developers** and **accessibility auditors**. It utilizes a [set of rules](https://www.ibm.com/able/requirements/checker-rule-sets) and the `accessibility-checker-engine`, which detects accessibility issues for web pages and web applications. The `accessibility-checker-extension` integrates into the browser development tools, providing an integrated checking experience, a keyboard checker mode visualization, and helps users quickly identify the source of accessibility issues and try fixes.
+It's an open-source freely available set of tools for web **developers** and **accessibility auditors**. It utilizes a [set of rules](https://www.ibm.com/able/requirements/checker-rule-sets) and the `accessibility-checker-engine`, which detects accessibility issues on web pages and web applications. The `accessibility-checker-extension` integrates into the browser development tools (DevTools), providing an integrated checking experience, a keyboard checker mode visualization, and helps users quickly identify the source of accessibility issues and try fixes.
 
 The Checker does not collect or send your web data to any servers:
 - all your web data is kept local 
 - the rules and engine are downloaded and run locally
 - no data is being used, sold, or transferred to 3rd parties
 
-### Plug-ins and packages
-The Checker is available from the following stores and [NPM](https://www.npmjs.com/) packages:
+### Extensions and packages
+The Checker is available as a DevTools extension and [NPM](https://www.npmjs.com/) package from the following stores:
 - [Chrome web store](https://chrome.google.com/webstore/detail/ibm-equal-access-accessib/lkcagbfjnkomcinoddgooolagloogehp)
-- [Firefox browser ADD-ONS](https://addons.mozilla.org/en-US/firefox/addon/accessibility-checker/)
+- [Firefox ADD-ONS](https://addons.mozilla.org/en-US/firefox/addon/accessibility-checker/)
 - [Karma plugin](https://www.npmjs.com/package/karma-accessibility-checker)
 - [NodeJS module package](https://www.npmjs.com/package/accessibility-checker)
-- [Cypress package](https://www.npmjs.com/package/cypress-accessibility-checker) 
+- [Cypress package](https://www.npmjs.com/package/cypress-accessibility-checker)
+- [Edge Add-on](https://microsoftedge.microsoft.com/addons/detail/ibm-equal-access-accessib/ompccpejakabkmfepbijnagedbdfldka) 
 
 ### Videos
 * [Intro video](https://www.ibm.com/able/toolkit/tools#develop) - An introduction to the browser web developer tools extension and how to install it
-* [Focus view video](https://www.ibm.com/able/toolkit/tools#develop) - A demo of the ‘Focus view’ for unit testing
+* [Focus view video](https://www.ibm.com/able/toolkit/tools#develop) - A demo of the ‘Focus view’ feature for unit testing
 * [Create reports video](https://www.ibm.com/able/toolkit/tools#develop) - A demo of how to create reports and scan multiple pages
 
 ### Resources
