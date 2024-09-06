@@ -1,52 +1,45 @@
 # Overview - Accessibility Conformance Testing (ACT)
 
-The W3C established a community of developers of accessibility evaluation methodologies and testing tools and some accessibility Subject Matter Experts (SMEs). The community establishes and documents ACT Rules for testing the conformance of [WCAG](https://www.w3.org/WAI/standards-guidelines/wcag/). These test rules address automated, semi-automated, and manual testing, but since the Checker is primarily an automated test tool, that is the primary interest. ACT’s goal is to make accessibility testing more transparent, and thus reduce confusion caused by different interpretations of the standards (WCAG Success Criteria). ACT members write & share with the community and implement ACT Rules into their products and services.  They also use the ACT Rules to test their tool against and measure consistency and accuracy as reported in their ACT Implementation reports. ACT is not intended for end-users of accessibility tools, web developers, content authors, QA testers, etc. For more overview and background information, see [Accessibility Conformance Testing (ACT) Overview](https://www.w3.org/WAI/standards-guidelines/act/).
+The W3C established a community of developers of accessibility evaluation methodologies and testing tools and some accessibility Subject Matter Experts (SMEs). The community establishes and documents _ACT Rules_ for testing the conformance of [WCAG](https://www.w3.org/WAI/standards-guidelines/wcag/) and [ARIA](https://www.w3.org/WAI/standards-guidelines/aria/). These test rules address automated, semi-automated, and manual testing, but since the Checker is primarily an automated test tool, that is the primary interest. ACT’s goal is to make accessibility testing more transparent, and thus reduce confusion caused by different interpretations of the standards (WCAG Success Criteria). ACT members write & share with the community and implement ACT Rules into their products and services.  They also test their tool against the ACT Rules and measure consistency and accuracy as reported in their [ACT Implementation reports](https://www.w3.org/WAI/standards-guidelines/act/implementations/). ACT is _**not**_ intended for end-users of accessibility tools, web developers, content authors, QA testers, etc. For more overview and background information, see [Accessibility Conformance Testing (ACT) Overview](https://www.w3.org/WAI/standards-guidelines/act/).
 
 ## ACT Rules
 
-[All ACT rules are listed](https://www.w3.org/WAI/standards-guidelines/act/rules/) in categories by the standard or specification that they cover, including WCAG, ARIA, Proposed Rules, and beyond.
+1. [All ACT rules are listed](https://www.w3.org/WAI/standards-guidelines/act/rules/) by the standard or specification that they cover, including WCAG, ARIA, Proposed Rules, and beyond.
 
-All ACT rules follow a [review and publishing process](https://www.w3.org/WAI/standards-guidelines/act/#who-develops-act).
+1. All ACT rules follow a [review and publishing process](https://www.w3.org/WAI/standards-guidelines/act/#who-develops-act).
 
-Each ACT rule has a 6 character ID, description, applicability, expectations, assumptions, the WCAG criteria it maps to (reports against), and test cases.
+1. Each ACT rule has a 6 character ID, description, applicability, expectations, assumptions, the WCAG criteria it maps to (reports against), and example test cases.
 
-Each rule’s Test Cases (test case snippets) include Passing examples, Failing examples, and Inapplicable examples 
+1. Each rule’s Test Cases (test case snippets) include Passing examples, Failing examples, and Inapplicable examples 
 
-See an example - [Rule ID: 2779a5 - HTML page has non-empty title](https://www.w3.org/WAI/standards-guidelines/act/rules/html-page-non-empty-title-2779a5/) [[w3.org/WAI/standards-guidelines/act/rules/2779a5/](https://www.w3.org/WAI/standards-guidelines/act/rules/2779a5/)]. 
+   * See an example - [Rule ID: 2779a5 - HTML page has non-empty title](https://www.w3.org/WAI/standards-guidelines/act/rules/html-page-non-empty-title-2779a5/) [[w3.org/WAI/standards-guidelines/act/rules/2779a5/](https://www.w3.org/WAI/standards-guidelines/act/rules/2779a5/)]. 
 
-The ACT Rule ID is found in many URLs, such as:
+   * The ACT Rule ID is found in the URLs, such as:
 
-Rule description URL: e.g.  [w3.org/WAI/standards-guidelines/act/rules/97a4e1/](https://www.w3.org/WAI/standards-guidelines/act/rules/97a4e1/) 
+      * Rule description URL: e.g.  [w3.org/WAI/standards-guidelines/act/rules/97a4e1/](https://www.w3.org/WAI/standards-guidelines/act/rules/97a4e1/) 
 
-Rule test case URL: e.g.  [w3.org/WAI/content-assets/wcag-act-rules/testcases/97a4e1/….html](https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/97a4e1/a4cc71b0434f71f4ea0069c409f73e0207dfb403.html)
+      * Rule test case URL: e.g.  [w3.org/WAI/content-assets/wcag-act-rules/testcases/97a4e1/….html](https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/97a4e1/a4cc71b0434f71f4ea0069c409f73e0207dfb403.html)
 
 ## IBM Checker mapping to ACT
 
-Individual Checker rules may test and map (reports against) one or more ACT rules by identifying the ACT ID in the rule_name_.ts file using the act: [], declaration.
+1. Individual Checker rules may test and map (reports against) one or more ACT rules by identifying the ACT ID in the `rule_name_.ts` file using the `act: [ ],` declaration.
 
-See example [img_alt_valid.ts](https://github.com/IBMa/equal-access/blob/master/accessibility-checker-engine/src/v4/rules/img_alt_valid.ts) Checker rule maps to act: "23a2a8" around line 53 in the rule’s logic code.
+   1. See example [img_alt_valid.ts](https://github.com/IBMa/equal-access/blob/master/accessibility-checker-engine/src/v4/rules/img_alt_valid.ts) Checker rule maps to `act: "23a2a8"` around line 53 in the rule’s logic code.
 
-See example [aria_id_unique.ts](https://github.com/IBMa/equal-access/blob/master/accessibility-checker-engine/src/v4/rules/aria_id_unique.ts) where a single Checker rule maps to more than one ACT rule - act: ["59796f", "6a7281"],
+   1. See example [aria_id_unique.ts](https://github.com/IBMa/equal-access/blob/master/accessibility-checker-engine/src/v4/rules/aria_id_unique.ts) where a single Checker rule maps to more than one ACT rule - `act: ["59796f", "6a7281"],`
 
-See example [aria_graphic_labelled.ts](https://github.com/IBMa/equal-access/blob/master/accessibility-checker-engine/src/v4/rules/aria_graphic_labelled.ts) where a single Checker rules maps to multiple ACT test cases depending on the Fail reason - act: [{ "7d6734": {"Pass_0": "pass", "Fail_1": "inapplicable", "Fail_2": "fail", "Fail_3": "inapplicable" } }],
+   1. See example [aria_graphic_labelled.ts](https://github.com/IBMa/equal-access/blob/master/accessibility-checker-engine/src/v4/rules/aria_graphic_labelled.ts) where a single Checker rules maps to multiple ACT test cases depending on the Fail reason: `act: [{ "7d6734": {"Pass_0": "pass", "Fail_1": "inapplicable", "Fail_2": "fail", "Fail_3": "inapplicable" } }],`
 
-See example [aria_img_labelled.ts](https://github.com/IBMa/equal-access/blob/master/accessibility-checker-engine/src/v4/rules/aria_img_labelled.ts) where a single Checker rule maps to multiple ACT Rules and multiple test cases:
-
-act: ["23a2a8", {
-
-         "7d6734": {
-
-                "Pass_0": "pass",
-
-                "Fail_1": "inapplicable",
-
-                 "Fail_2": "fail",
-
-                 "Fail_3": "inapplicable"
-
-           }
-
-        }],
+   1. See example [aria_img_labelled.ts](https://github.com/IBMa/equal-access/blob/master/accessibility-checker-engine/src/v4/rules/aria_img_labelled.ts) where a single Checker rule maps to multiple ACT Rules and multiple test cases:
+```
+act: ["23a2a8", { "7d6734": {
+                  "Pass_0": "pass",
+                  "Fail_1": "inapplicable",
+                  "Fail_2": "fail",
+                  "Fail_3": "inapplicable"
+                 }
+      }],
+```
 
 ## ACT Results
 
