@@ -11,9 +11,9 @@
   * [Key files](https://github.com/IBMa/equal-access/wiki/Key-files)
   * [Style Guide for Checker Help, Messages, and ruleIDs](https://github.com/IBMa/equal-access/wiki/Style-Guide---Checker-Help-and-Messages)
 
-## [W3C ACT Implementation](https://github.com/IBMa/equal-access/wiki/ACT)
-* Overview
-* ACT Rules
-* IBM Checker mapping to ACT
-* ACT Results
-* ACT Implementation report
+## W3C ACT Implementation
+* [Overview](https://github.com/IBMa/equal-access/wiki/W3C-ACT-Implementation#overview---accessibility-conformance-testing-act)
+* [ACT Rules]()
+* [IBM Checker mapping to ACT]()
+* [ACT Results]()
+* [ACT Implementation report]()
