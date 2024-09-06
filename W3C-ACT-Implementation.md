@@ -22,15 +22,15 @@ The W3C established a community of developers of accessibility evaluation method
 
 ## Checker mapping to ACT
 
-1. Individual Checker rules may test and reports against (map to) one or more ACT rules by identifying the ACT rules ID in its `checker_rule_name_.ts` file using the `act: [ _act_rule_ID_here_ ],` declaration.
+Individual Checker rules may test and report against (map to) one or more ACT rules by identifying the ACT rules ID in its `checker_rule_name_.ts` file using the `act: [ _act_rule_ID_here_ ],` declaration:
 
-   1. See example [img_alt_valid.ts](https://github.com/IBMa/equal-access/blob/master/accessibility-checker-engine/src/v4/rules/img_alt_valid.ts), this Checker rule maps to `act: "23a2a8"` around line 53 in the rule’s logic code.
+- See example [img_alt_valid.ts](https://github.com/IBMa/equal-access/blob/master/accessibility-checker-engine/src/v4/rules/img_alt_valid.ts), this Checker rule maps to `act: "23a2a8"` around line 53 in the rule’s logic code.
 
-   1. See example [aria_id_unique.ts](https://github.com/IBMa/equal-access/blob/master/accessibility-checker-engine/src/v4/rules/aria_id_unique.ts) where a single Checker rule maps to more than one ACT rule: `act: ["59796f", "6a7281"],`
+- See example [aria_id_unique.ts](https://github.com/IBMa/equal-access/blob/master/accessibility-checker-engine/src/v4/rules/aria_id_unique.ts) where a single Checker rule maps to more than one ACT rule: `act: ["59796f", "6a7281"],`
 
-   1. See example [aria_graphic_labelled.ts](https://github.com/IBMa/equal-access/blob/master/accessibility-checker-engine/src/v4/rules/aria_graphic_labelled.ts) where a single Checker rules maps to multiple ACT test cases depending on the Fail reasons: `act: [{ "7d6734": {"Pass_0": "pass", "Fail_1": "inapplicable", "Fail_2": "fail", "Fail_3": "inapplicable" } }],`
+- See example [aria_graphic_labelled.ts](https://github.com/IBMa/equal-access/blob/master/accessibility-checker-engine/src/v4/rules/aria_graphic_labelled.ts) where a single Checker rules maps to multiple ACT test cases depending on the Fail reasons: `act: [{ "7d6734": {"Pass_0": "pass", "Fail_1": "inapplicable", "Fail_2": "fail", "Fail_3": "inapplicable" } }],`
 
-   1. See example [aria_img_labelled.ts](https://github.com/IBMa/equal-access/blob/master/accessibility-checker-engine/src/v4/rules/aria_img_labelled.ts) where a single Checker rule maps to multiple ACT Rules and multiple test cases:
+- See example [aria_img_labelled.ts](https://github.com/IBMa/equal-access/blob/master/accessibility-checker-engine/src/v4/rules/aria_img_labelled.ts) where a single Checker rule maps to multiple ACT Rules and multiple test cases:
 ```
 act: ["23a2a8", { "7d6734": {
                   "Pass_0": "pass",
