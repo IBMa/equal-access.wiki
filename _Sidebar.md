@@ -4,6 +4,7 @@
 ## Development Notes
 * Releases
   * [Release notes](https://github.com/IBMa/equal-access/wiki/Release-notes)
+  * [Apache 2.0 License](https://github.com/IBMa/equal-access?tab=Apache-2.0-1-ov-file#readme)
 * Extension
   * [Extension architecture](https://github.com/IBMa/equal-access/wiki/Accessibility-Checker-Extension-architecture-notes)
 * Engine
