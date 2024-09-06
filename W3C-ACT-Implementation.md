@@ -43,7 +43,13 @@ act: ["23a2a8", { "7d6734": {
 
 ## ACT Results
 
-1. See [test-act-w3](https://github.com/IBMa/equal-access/blob/master/accessibility-checker/test-act-w3/main.js) in the accessibility-checker repo that uses Puppeteer to run the ACT test cases and report the results.
+1. See [test-act-w3](https://github.com/IBMa/equal-access/blob/master/accessibility-checker/test-act-w3/main.js) in the accessibility-checker repo that uses Puppeteer to run the ACT test cases and report the results. 
+   - The data used to build the report comes from [...accessibility-checker/test-act-w3/act-report-vs.json](https://github.com/IBMa/equal-access/blob/master/accessibility-checker/test-act-w3/act-report-v2.json).  
+   - The `isPartOf` is the mapping (reporting) to WCAG that the Checker will report in the results and ACT will use to match the results. 
+   - How those Success Criteria #'s (`scID`'s) are defined is in the [...accessibility-checker-engine/src/v4/sc-urls.json](https://github.com/IBMa/equal-access/blob/master/accessibility-checker-engine/src/v4/sc-urls.json). Some examples:
+      - `"isPartOf": ["WCAG2:identify-input-purpose"` is defined by `"scId": "WCAG2:non-text-content"` that maps to `"num": "1.1.1"`.
+      - `"isPartOf": ["ARIA:aria-specification"` is defined by `"scId": [],` that maps to `None` by ACT.
+      - `"isPartOf": ["HTML:html-specification"` is defined by `"scId": [],` that maps to `None` by ACT.
 
 1. See the _ACT Test Results_ (act-report-v2.txt) Artifact created from [Actions](https://github.com/IBMa/equal-access/actions) by each PR build that details the results of running the Checker against the ACT rule _Test Cases_. The results file is available in _Actions_ for debugging purposes.
 
@@ -55,9 +61,9 @@ act: ["23a2a8", { "7d6734": {
 
 ## ACT Implementation report
 
-- After each deployment, the Checker sends the results to ACT.
+- After each deployment, the Checker sends the [test results to ACT](https://unpkg.com/accessibility-checker-engine@next/act-report-v2.json). The data is published using the [EARL+JSON-LD data format](https://act-rules.github.io/pages/implementations/earl-reports/).
 
-- The “official results” are publicly available a day later from the [ACT Implementation Reports](https://www.w3.org/WAI/standards-guidelines/act/implementations/) page when ACT updates it. See the [Equal Access Accessibility Checker](https://www.w3.org/WAI/standards-guidelines/act/implementations/equal-access/) after each deployment. Results from other test tools are also publicly available. Note the date in the report. Ignore the Checker version in the report until ACT fixes the issue.
+- The “official results” are publicly available a day later from the [ACT Implementation Reports](https://www.w3.org/WAI/standards-guidelines/act/implementations/) page when ACT updates it. See the [Equal Access Accessibility Checker](https://www.w3.org/WAI/standards-guidelines/act/implementations/equal-access/) linked from that page. Results from other test tools are also publicly available. Note the date in the report. Ignore the Checker version in the report until ACT fixes the issue.
 
 - The Checker results sent to ACT are formatted by ACT into the common-looking report.
 
