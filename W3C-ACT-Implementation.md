@@ -22,7 +22,7 @@ The W3C established a community of developers of accessibility evaluation method
 
 ## Checker mapping to ACT
 
-Individual Checker rules may test and report against (map to) one or more ACT rules by identifying the ACT rule's ID (6 character) in its `checker_rule_name_.ts` file using the `act: [ _act_6 character_rule_ID_here_ ],` declaration:
+The ACT community describes how implementations, such as the Checker, should approach the [Mapping to Rules](https://act-rules.github.io/pages/implementations/mapping/). Individual Checker rules may test and report against (map to) one or more ACT rules by identifying the ACT rule's ID (6 character) in its `checker_rule_name_.ts` file using the `act: [ _act_6 character_rule_ID_here_ ],` declaration:
 
 - See example [img_alt_valid.ts](https://github.com/IBMa/equal-access/blob/master/accessibility-checker-engine/src/v4/rules/img_alt_valid.ts), this Checker rule maps to `act: "23a2a8"` at around line 53 in the rule’s logic code.
 
@@ -43,7 +43,6 @@ act: ["23a2a8", { "7d6734": {
 
 ## ACT Results
 
-1. See the ACT community's description of how implementations should approach the [Mapping to Rules](https://act-rules.github.io/pages/implementations/mapping/).
 1. See [.../accessibility-checker/test-act-w3/main.js](https://github.com/IBMa/equal-access/blob/master/accessibility-checker/test-act-w3/main.js) in the Checker repo that uses Puppeteer to run the ACT test cases and report the results. 
    - The data sent to W3C ACT is [...@next/act-report-v2.json](https://unpkg.com/accessibility-checker-engine@next/act-report-v2.json).  
    - The `isPartOf` is the mapping (reporting) to WCAG that the Checker reports in the results and ACT will use to match the results. 
