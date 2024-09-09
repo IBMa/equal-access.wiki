@@ -95,5 +95,5 @@ The following statements help clear up the purpose and high level understanding 
 
 - Both the ACT Community Git repo and the [W3C list of ACT Rules](https://www.w3.org/WAI/standards-guidelines/act/rules/) contain an _Implementation_ section for each rule showing which tool supports that particular ACT rule. For example, see ACT rule `97a4e1` [_Button has non-empty accessible name_](https://www.w3.org/WAI/standards-guidelines/act/rules/97a4e1/#implementations).
 
-- The Checker does not list the ACT rules it implements in its own documentation.
+- The Checker does not list the ACT rules it implements in its own documentation. See the [Equal Access Accessibility Checker](https://www.w3.org/WAI/standards-guidelines/act/implementations/equal-access/) implementation report on the ACT website.
 
