@@ -70,15 +70,13 @@ act: ["23a2a8", { "7d6734": {
 
 - After each deployment, the Checker sends the [test results to ACT](https://unpkg.com/accessibility-checker-engine@next/act-report-v2.json). The data is published using the [EARL+JSON-LD data format](https://act-rules.github.io/pages/implementations/earl-reports/).
 
-- The “official results” are publicly available a day later from the [ACT Implementation Reports](https://www.w3.org/WAI/standards-guidelines/act/implementations/) page when ACT updates it. See the [Equal Access Accessibility Checker](https://www.w3.org/WAI/standards-guidelines/act/implementations/equal-access/) linked from that page. Results from other test tools are also publicly available. Note the date in the report. Ignore the Checker version in the report until ACT fixes the issue.
-
-- The Checker results sent to ACT are formatted by ACT into the common-looking report.
-
-- Does the ACT Community still use the Git repo at [act-rules.github.io/rules](https://act-rules.github.io/rules/2779a5/)? The JSON file that indexes all the rules is at [act-rules.github.io/testcases.json](https://act-rules.github.io/testcases.json).
+- The “official results” are publicly available a day later from the [ACT Implementation Reports](https://www.w3.org/WAI/standards-guidelines/act/implementations/) page when ACT formats it into the common-looking report. See the [Equal Access Accessibility Checker](https://www.w3.org/WAI/standards-guidelines/act/implementations/equal-access/) linked from that page. Results from other test tools are also publicly available. Note the date in the report. Ignore the Checker version in the report until ACT fixes the issue.
 
 ## Background for contributors
 
 The following statements help clear up the purpose and high level understanding of these related topics and specs:
+
+- The ACT Community uses the Git repo at [act-rules.github.io/rules](https://act-rules.github.io/rules/2779a5/). The JSON file that indexes all the rules is at [act-rules.github.io/testcases.json](https://act-rules.github.io/testcases.json).
 
 - The Evaluation and Report Language ([EARL](https://www.w3.org/WAI/standards-guidelines/earl/)) is a machine-readable format for expressing test results (not the rules) that tool developers use to send their results to ACT.
 
@@ -93,6 +91,5 @@ The following statements help clear up the purpose and high level understanding 
 - Each ACT rule has the following sections: these links go to an example rule: [ARIA required context role](https://www.w3.org/WAI/standards-guidelines/act/rules/aria-required-context-role-ff89c9/)):
 [Applicability](https://www.w3.org/WAI/standards-guidelines/act/rules/aria-required-context-role-ff89c9/#applicability), [Expectation](https://www.w3.org/WAI/standards-guidelines/act/rules/aria-required-context-role-ff89c9/#expectation), [Assumptions](https://www.w3.org/WAI/standards-guidelines/act/rules/aria-required-context-role-ff89c9/#assumptions), [Accessibility Support](https://www.w3.org/WAI/standards-guidelines/act/rules/aria-required-context-role-ff89c9/#accessibility-support), [Background](https://www.w3.org/WAI/standards-guidelines/act/rules/aria-required-context-role-ff89c9/#background), [Test Cases](https://www.w3.org/WAI/standards-guidelines/act/rules/aria-required-context-role-ff89c9/#test-cases), [Glossary](https://www.w3.org/WAI/standards-guidelines/act/rules/aria-required-context-role-ff89c9/#glossary), [Implementations](https://www.w3.org/WAI/standards-guidelines/act/rules/aria-required-context-role-ff89c9/#implementations), [Change log](https://www.w3.org/WAI/standards-guidelines/act/rules/aria-required-context-role-ff89c9/#changelog). 
 
-- ACT Community Git repo also includes: 
-   - Same above sections and an additional section called Acknowledgements of who created / submitted the rule (see example at https://act-rules.github.io/rules/ff89c9#acknowledgments)
+- ACT Community Git repo also includes an additional section called Acknowledgements of who created / submitted the rule (see example at [act-rules.github.io/rules/ff89c9#acknowledgments](https://act-rules.github.io/rules/ff89c9#acknowledgments)
    - Both the ACT Community Git repo and the [W3C list of ACT Rules](https://www.w3.org/WAI/standards-guidelines/act/rules/) contain an Implementation Report per rule showing which tool supports that particular ACT rule. One goal of the Checker squad would be to determine and eventually publish the support in the Checker for the particular ACT rule. Perhaps the squad could publish that eventual implementation support report on the IBM Equal Access Toolkit Tools (https://www.ibm.com/able/toolkit/tools) page, [Equal Access Git repo](https://github.com/IBMa/equal-access) (https://github.com/IBMa/equal-access), and/or in the user documentation.
