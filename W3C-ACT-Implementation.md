@@ -43,13 +43,15 @@ act: ["23a2a8", { "7d6734": {
 
 ## ACT Results
 
-1. See [test-act-w3](https://github.com/IBMa/equal-access/blob/master/accessibility-checker/test-act-w3/main.js) in the accessibility-checker repo that uses Puppeteer to run the ACT test cases and report the results. 
-   - The data used to build the report comes from [...accessibility-checker/test-act-w3/act-report-vs.json](https://github.com/IBMa/equal-access/blob/master/accessibility-checker/test-act-w3/act-report-v2.json).  
-   - The `isPartOf` is the mapping (reporting) to WCAG that the Checker will report in the results and ACT will use to match the results. 
-   - How those Success Criteria #'s (`scID`'s) are defined is in the [...accessibility-checker-engine/src/v4/sc-urls.json](https://github.com/IBMa/equal-access/blob/master/accessibility-checker-engine/src/v4/sc-urls.json). Some examples:
+1. See the ACT community's description of how implementations should approach the [Mapping to Rules](https://act-rules.github.io/pages/implementations/mapping/).
+1. See [.../accessibility-checker/test-act-w3/main.js](https://github.com/IBMa/equal-access/blob/master/accessibility-checker/test-act-w3/main.js) in the Checker repo that uses Puppeteer to run the ACT test cases and report the results. 
+   - The data sent to W3C ACT is [...@next/act-report-v2.json](https://unpkg.com/accessibility-checker-engine@next/act-report-v2.json).  
+   - The `isPartOf` is the mapping (reporting) to WCAG that the Checker reports in the results and ACT will use to match the results. 
+   - How the Success Criteria #'s (`scID`'s) are defined is in the [...accessibility-checker-engine/src/v4/sc-urls.json](https://github.com/IBMa/equal-access/blob/master/accessibility-checker-engine/src/v4/sc-urls.json). Some examples:
       - `"isPartOf": ["WCAG2:identify-input-purpose"` is defined by `"scId": "WCAG2:non-text-content"` that maps to `"num": "1.1.1"`.
-      - `"isPartOf": ["ARIA:aria-specification"` is defined by `"scId": [],` that maps to `None` by ACT.
+      - `"isPartOf": [ [] ]` is defined by `ARIA` and `HTML` as  `"scId": [],` that maps to `None` by ACT.
       - `"isPartOf": ["HTML:html-specification"` is defined by `"scId": [],` that maps to `None` by ACT.
+   - The scID's, such as `"WCAG2:non-text-content"` are defined by ACT at ?
 
 1. See the _ACT Test Results_ (act-report-v2.txt) Artifact created from [Actions](https://github.com/IBMa/equal-access/actions) by each PR build that details the results of running the Checker against the ACT rule _Test Cases_. The results file is available in _Actions_ for debugging purposes.
 
