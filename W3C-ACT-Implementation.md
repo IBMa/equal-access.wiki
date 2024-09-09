@@ -48,15 +48,14 @@ act: ["23a2a8", { "7d6734": {
    - The `isPartOf` is the mapping (reporting) to WCAG that the Checker reports in the results and ACT will use to match the results. 
    - How the Success Criteria #'s (`scID`'s) are defined is in the [...accessibility-checker-engine/src/v4/sc-urls.json](https://github.com/IBMa/equal-access/blob/master/accessibility-checker-engine/src/v4/sc-urls.json). Some examples:
       - `"isPartOf": ["WCAG2:identify-input-purpose"` is defined by `"scId": "WCAG2:non-text-content"` that maps to `"num": "1.1.1"`.
-      - `"isPartOf": [ [] ]` is defined by `ARIA` and `HTML` as  `"scId": [],` that maps to `None` by ACT.
-      - `"isPartOf": ["HTML:html-specification"` is defined by `"scId": [],` that maps to `None` by ACT.
-   - The scID's, such as `"WCAG2:non-text-content"` are defined by ACT at ?
+      - `"isPartOf": [ [] ]` is defined by `ARIA` and `HTML` as  `"scId": [],` so those map to `None` by ACT.
+   - The scID's, such as `"WCAG2:non-text-content"` were originally defined by ACT at [github.com/act-rules/act-tools/blob/main/src/data/sc-urls.json(https://github.com/act-rules/act-tools/blob/main/src/data/sc-urls.json).
 
-1. See the _ACT Test Results_ (act-report-v2.txt) Artifact created from [Actions](https://github.com/IBMa/equal-access/actions) by each PR build that details the results of running the Checker against the ACT rule _Test Cases_. The results file is available in _Actions_ for debugging purposes.
+1. See the _ACT Test Results_ (act-report-v2.txt) Artifact created from [Actions](https://github.com/IBMa/equal-access/actions) by each PR build that details the results of running the Checker against the ACT rule _Test Cases_. The results file is available in _Actions_ for debugging and QA purposes.
 
    1. Each ACT rule is listed, each test case is listed, and if there is a mismatch, then there is a message, such as “Expected passed, but returned earl:failed”
 
-   1. If no Checker rule maps to an ACT rule, then a message: “_? No checker rules_“ is listed.
+   1. If no Checker rule maps to an ACT rule, then a message: “_? No checker rules_“ is listed under that ACT rule.
 
    1. See sample _ACT Test Results_ ([act-report-v2.txt](https://ibm.box.com/s/m47bxupo5hew0jgsxgb5hlm0502zyjv7)) file saved to Box. But, it is best to view the _Artifact_ file from _Actions_ for the most current results. 
 
