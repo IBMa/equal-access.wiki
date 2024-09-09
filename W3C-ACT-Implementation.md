@@ -16,9 +16,9 @@ The W3C established a community of developers of accessibility evaluation method
 
    * The ACT Rule ID is found in the URLs, such as:
 
-      * Rule description URL: e.g.  [w3.org/WAI/standards-guidelines/act/rules/97a4e1/](https://www.w3.org/WAI/standards-guidelines/act/rules/97a4e1/) 
+      * Rule `97a4e1` description URL: e.g.  [w3.org/WAI/standards-guidelines/act/rules/97a4e1/](https://www.w3.org/WAI/standards-guidelines/act/rules/97a4e1/) 
 
-      * Rule test case URL: e.g.  [w3.org/WAI/content-assets/wcag-act-rules/testcases/97a4e1/….html](https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/97a4e1/a4cc71b0434f71f4ea0069c409f73e0207dfb403.html)
+      * Rule `97a4e1` test case URL: e.g.  [w3.org/WAI/content-assets/wcag-act-rules/testcases/97a4e1/….html](https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/97a4e1/a4cc71b0434f71f4ea0069c409f73e0207dfb403.html)
 
 ## Checker mapping to ACT
 
