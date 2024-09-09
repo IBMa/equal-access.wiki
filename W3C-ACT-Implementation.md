@@ -8,7 +8,7 @@ The W3C established a community of developers of accessibility evaluation method
 
 1. All ACT rules follow a [review and publishing process](https://www.w3.org/WAI/standards-guidelines/act/#who-develops-act).
 
-1. Each ACT rule has a 6 character ID, description, applicability, expectations, assumptions, the WCAG criteria it maps to (reports against), and example test cases.
+1. Each ACT rule has a 6 character Rule ID, description, applicability, expectations, assumptions, the WCAG criteria it maps to (reports against), and example test cases.
 
 1. Each rule’s Test Cases include _Passing_ examples, _Failing_ examples, and _Inapplicable_ examples 
 
@@ -22,7 +22,7 @@ The W3C established a community of developers of accessibility evaluation method
 
 ## Checker mapping to ACT
 
-Individual Checker rules may test and report against (map to) one or more ACT rules by identifying the ACT rules ID in its `checker_rule_name_.ts` file using the `act: [ _act_rule_ID_here_ ],` declaration:
+Individual Checker rules may test and report against (map to) one or more ACT rules by identifying the ACT rule's ID in its `checker_rule_name_.ts` file using the `act: [ _act_rule_ID_here_ ],` declaration:
 
 - See example [img_alt_valid.ts](https://github.com/IBMa/equal-access/blob/master/accessibility-checker-engine/src/v4/rules/img_alt_valid.ts), this Checker rule maps to `act: "23a2a8"` around line 53 in the rule’s logic code.
 
