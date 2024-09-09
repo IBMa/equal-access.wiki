@@ -41,6 +41,13 @@ act: ["23a2a8", { "7d6734": {
       }],
 ```
 
+- The Checker reports the individual ACT test case results with one of the following values in the outcome:
+   - `earl:passed`: A node in the test case passed the rule
+   - `earl:failed`: A node in the test case failed the rule
+   - `earl:inapplicable`: The rule is inapplicable in the test case
+   - `earl:cantTell`: The tool could not be sure whether or not a node passed of failed the rule
+   - `earl:untested: The rule was not executed on the test case
+
 ## ACT Results
 
 1. See [.../accessibility-checker/test-act-w3/main.js](https://github.com/IBMa/equal-access/blob/master/accessibility-checker/test-act-w3/main.js) in the Checker repo that uses Puppeteer to run the ACT test cases and report the results. 
@@ -49,7 +56,7 @@ act: ["23a2a8", { "7d6734": {
    - How the Success Criteria #'s (`scID`'s) are defined is in the [...accessibility-checker-engine/src/v4/sc-urls.json](https://github.com/IBMa/equal-access/blob/master/accessibility-checker-engine/src/v4/sc-urls.json). Some examples:
       - `"isPartOf": ["WCAG2:identify-input-purpose"` is defined by `"scId": "WCAG2:non-text-content"` that maps to `"num": "1.1.1"`.
       - `"isPartOf": [ [] ]` is defined by `ARIA` and `HTML` as  `"scId": [],` so those map to `None` by ACT.
-   - The scID's, such as `"WCAG2:non-text-content"` were originally defined by ACT at [github.com/act-rules/act-tools/blob/main/src/data/sc-urls.json(https://github.com/act-rules/act-tools/blob/main/src/data/sc-urls.json).
+   - The scID's, such as `"WCAG2:non-text-content"` were originally defined by ACT at [github.com/act-rules/act-tools/blob/main/src/data/sc-urls.json](https://github.com/act-rules/act-tools/blob/main/src/data/sc-urls.json).
 
 1. See the _ACT Test Results_ (act-report-v2.txt) Artifact created from [Actions](https://github.com/IBMa/equal-access/actions) by each PR build that details the results of running the Checker against the ACT rule _Test Cases_. The results file is available in _Actions_ for debugging and QA purposes.
 
