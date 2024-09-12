@@ -46,7 +46,7 @@ act: ["23a2a8", { "7d6734": {
    - `earl:failed`: A node in the test case failed the rule
    - `earl:inapplicable`: The rule is inapplicable in the test case
    - `earl:cantTell`: The tool could not be sure whether or not a node passed of failed the rule
-   - `earl:untested: The rule was not executed on the test case
+   - `earl:untested`: The rule was not executed on the test case
 
 ## ACT Results
 
