@@ -3,7 +3,7 @@
 ## About
 The IBM Equal Access Accessibility Checker is a set of [automated test tools](https://www.ibm.com/able/toolkit/verify/automated) that check web code for accessibility issues. 
 
-It's an open-source freely available set of tools for web **developers** and **accessibility auditors**. It utilizes a [set of rules](https://www.ibm.com/able/requirements/checker-rule-sets) and the `accessibility-checker-engine`, which detects accessibility issues on web pages and web applications. The `accessibility-checker-extension` integrates into the browser development tools (DevTools), providing an integrated checking experience, a keyboard checker mode visualization, and helps users quickly identify the source of accessibility issues and try fixes. The Checker is also available as a package for supported CI/CD environments and automated testing frameworks.
+It's an open-source freely available set of tools for web **developers** and **accessibility auditors**. It utilizes a [set of rules](https://www.ibm.com/able/requirements/checker-rule-sets) and the `accessibility-checker-engine`, which detects accessibility issues on web pages and web applications. The `accessibility-checker-extension` integrates into the browser DevTools, providing an integrated scanning experience, a keyboard checker mode visualization, and helps users quickly identify the source of accessibility issues, understand what to do, and try fixes. The Checker is also available as a package for CI/CD environments and automated testing frameworks.
 
 The Checker does not collect or send your web data to any servers:
 - all your web data is kept local 
@@ -11,13 +11,13 @@ The Checker does not collect or send your web data to any servers:
 - no data is being used, sold, or transferred to 3rd parties
 
 ### Extensions
-The Checker is available as a browser DevTools extension from the following stores:
+The Checker is available as a browser development tools (DevTools) extension from the following stores:
 - [Chrome web store](https://chrome.google.com/webstore/detail/ibm-equal-access-accessib/lkcagbfjnkomcinoddgooolagloogehp)
 - [Firefox ADD-ONS](https://addons.mozilla.org/en-US/firefox/addon/accessibility-checker/)
 - [Edge Add-on](https://microsoftedge.microsoft.com/addons/detail/ibm-equal-access-accessib/ompccpejakabkmfepbijnagedbdfldka) 
 
 ### Packages for automation 
-Packages are available for integrating into your Continuous Integrations/Continuous Development (CI/CD) environments, such as [NPM](https://www.npmjs.com/) and testing frameworks:
+Packages are available for integrating into your Continuous Integrations/Continuous Development (CI/CD) environments, such as [NPM](https://www.npmjs.com/), and testing frameworks:
 - [NodeJS module package](https://www.npmjs.com/package/accessibility-checker)
 - [Karma plugin](https://www.npmjs.com/package/karma-accessibility-checker)
 - [Cypress package](https://www.npmjs.com/package/cypress-accessibility-checker)
