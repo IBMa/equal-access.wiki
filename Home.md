@@ -21,7 +21,7 @@ Packages are available for integrating into your Continuous Integrations/Continu
 - [NodeJS module package](https://www.npmjs.com/package/accessibility-checker)
 - [Karma plugin](https://www.npmjs.com/package/karma-accessibility-checker)
 - [Cypress package](https://www.npmjs.com/package/cypress-accessibility-checker)
-- [Java]() 
+- [Java](https://central.sonatype.com/artifact/com.ibm.able/accessibility-checker) on Maven 
 
 ### Videos
 * [Intro video](https://www.ibm.com/able/toolkit/tools#develop) - An introduction to the browser web developer tools extension and how to install it
