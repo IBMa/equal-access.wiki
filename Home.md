@@ -16,12 +16,12 @@ The Checker is available as a browser development tools (DevTools) extension fro
 - [Firefox ADD-ONS](https://addons.mozilla.org/en-US/firefox/addon/accessibility-checker/)
 - [Edge Add-on](https://microsoftedge.microsoft.com/addons/detail/ibm-equal-access-accessib/ompccpejakabkmfepbijnagedbdfldka) 
 
-### Packages for automation 
-Packages are available for integrating into your Continuous Integrations/Continuous Development (CI/CD) environments, such as [NPM](https://www.npmjs.com/), and testing frameworks:
-- [NodeJS module package](https://www.npmjs.com/package/accessibility-checker)
+### Packages for test automation 
+Packages are available for integrating into your Continuous Integrations/Continuous Development (CI/CD) environments, such as [NPM](https://www.npmjs.com/) JavaScript, and testing frameworks (parsing engines) such as Selenium, Puppeteer, Playwright, and Zombie:
+- [NodeJS module](https://www.npmjs.com/package/accessibility-checker)
 - [Karma plugin](https://www.npmjs.com/package/karma-accessibility-checker)
 - [Cypress package](https://www.npmjs.com/package/cypress-accessibility-checker)
-- [Java](https://central.sonatype.com/artifact/com.ibm.able/accessibility-checker) on Maven 
+- [Java package](https://central.sonatype.com/artifact/com.ibm.able/accessibility-checker) on Maven 
 
 ### Videos
 * [Intro video](https://www.ibm.com/able/toolkit/tools#develop) - An introduction to the browser web developer tools extension and how to install it
