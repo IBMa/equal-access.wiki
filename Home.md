@@ -17,7 +17,7 @@ The Checker is available as a browser development tools (DevTools) extension fro
 - [Edge Add-on](https://microsoftedge.microsoft.com/addons/detail/ibm-equal-access-accessib/ompccpejakabkmfepbijnagedbdfldka) 
 
 ### Packages for test automation 
-Packages are available for integrating into your Continuous Integrations/Continuous Development (CI/CD) environments, such as [NPM](https://www.npmjs.com/) JavaScript, and testing frameworks (parsing engines) such as Selenium, Puppeteer, Playwright, and Zombie:
+Packages are available for integrating into your Continuous Integrations/Continuous Development (CI/CD) environments, such as Node Package Manager [NPM](https://www.npmjs.com/) JavaScript, and testing frameworks (parsing engines) such as Selenium, Puppeteer, Playwright, and Zombie:
 - [NodeJS module](https://www.npmjs.com/package/accessibility-checker)
 - [Karma plugin](https://www.npmjs.com/package/karma-accessibility-checker)
 - [Cypress package](https://www.npmjs.com/package/cypress-accessibility-checker)
@@ -25,7 +25,7 @@ Packages are available for integrating into your Continuous Integrations/Continu
 
 ### Videos
 * [Intro video](https://www.ibm.com/able/toolkit/tools#develop) - An introduction to the browser web developer tools extension and how to install it
-* [Focus view video](https://www.ibm.com/able/toolkit/tools#develop) - A demo of the ‘Focus view’ feature for unit testing
+* [Focus view video](https://www.ibm.com/able/toolkit/tools#develop) - A demo of the ‘_Focus view_’ feature for unit testing
 * [Create reports video](https://www.ibm.com/able/toolkit/tools#develop) - A demo of how to create reports and scan multiple pages
 
 ### Resources
