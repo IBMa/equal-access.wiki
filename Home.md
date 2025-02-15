@@ -15,7 +15,7 @@ The Checker is available as a browser development tools (DevTools) extension fro
 - [Edge Add-on](https://microsoftedge.microsoft.com/addons/detail/ibm-equal-access-accessib/ompccpejakabkmfepbijnagedbdfldka) 
 
 ### Packages for test automation 
-Packages are available for integrating into your Continuous Integrations/Continuous Development (CI/CD) environments, such as Node Package Manager [NPM](https://www.npmjs.com/) JavaScript, and testing frameworks (parsing engines) such as Selenium, Puppeteer, Playwright, and Zombie:
+Packages are available for integrating into your Continuous Integrations/Continuous Development (CI/CD) environments, such as Node Package Manager [NPM](https://www.npmjs.com/) for JavaScript environments and testing frameworks (parsing engines) such as Selenium, Puppeteer, Playwright, and Zombie:
 - [NodeJS module](https://www.npmjs.com/package/accessibility-checker)
 - [Karma plugin](https://www.npmjs.com/package/karma-accessibility-checker)
 - [Cypress package](https://www.npmjs.com/package/cypress-accessibility-checker)
