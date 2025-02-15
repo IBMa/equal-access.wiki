@@ -1,9 +1,7 @@
 # Welcome to the equal-access Wiki
 
 ## About
-The IBM Equal Access Accessibility Checker is a set of [automated test tools](https://www.ibm.com/able/toolkit/verify/automated) that check web code for accessibility issues. 
-
-It's an open-source freely available set of tools for web **developers** and **accessibility auditors**. It utilizes a [set of rules](https://www.ibm.com/able/requirements/checker-rule-sets) and the `accessibility-checker-engine`, which detects accessibility issues on web pages and web applications. The `accessibility-checker-extension` integrates into browser DevTools, providing an integrated scanning experience, a keyboard checker mode visualization, and helps users quickly identify the source of accessibility issues, understand what to do, and try fixes. The Checker is also available as a package for CI/CD environments and automated testing frameworks.
+The [IBM Equal Access Accessibility Checker](https://www.ibm.com/able/toolkit/verify/automated) is an open-source freely available set of tools for web **developers** and **accessibility auditors**. The `accessibility-checker-engine` utilizes a [set of rules](https://www.ibm.com/able/requirements/checker-rule-sets) that map to accessibility standards to detect accessibility issues in web content and applications. The `accessibility-checker-extension` integrates into browser DevTools, providing an integrated scanning experience, a keyboard checker mode visualization, and helps users quickly identify the source of accessibility issues, understand what to do, and try fixes. The Checker is also available as a package for CI/CD environments and automated testing frameworks.
 
 The Checker does not collect or send your web data to any servers:
 - all your web data is kept local 
