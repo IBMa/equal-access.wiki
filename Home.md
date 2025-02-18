@@ -17,7 +17,7 @@ The Checker is available as a browser development tools (DevTools) extension fro
 ### Packages for test automation 
 Packages are available for integrating into your Continuous Integrations/Continuous Development (CI/CD) environments, such as Node Package Manager [NPM](https://www.npmjs.com/) for JavaScript environments and testing frameworks (parsing engines) such as Selenium, Puppeteer, Playwright, and Zombie:
 - [NodeJS module](https://www.npmjs.com/package/accessibility-checker)
-- [Karma plugin](https://www.npmjs.com/package/karma-accessibility-checker), [deprecated April 2023](https://www.npmjs.com/package/karma)
+- [Karma plugin](https://www.npmjs.com/package/karma-accessibility-checker), [package deprecated April 2023](https://www.npmjs.com/package/karma)
 - [Cypress package](https://www.npmjs.com/package/cypress-accessibility-checker)
 - [Java package](https://central.sonatype.com/artifact/com.ibm.able/accessibility-checker) on Maven 
 
