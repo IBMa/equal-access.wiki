@@ -68,9 +68,11 @@ act: ["23a2a8", { "7d6734": {
 
 ## ACT Implementation report
 
-- After each deployment, the Checker sends the [test results to ACT](https://unpkg.com/accessibility-checker-engine@next/act-report-v2.json). The data is published using the [EARL+JSON-LD data format](https://act-rules.github.io/pages/implementations/earl-reports/).
+- After each deployment, the Checker sends the [test results to ACT](https://unpkg.com/accessibility-checker-engine@next/act-report-v2.json). The data in is published using the [EARL+JSON-LD data format](https://act-rules.github.io/pages/implementations/earl-reports/).
 
-- The “official results” are publicly available a day later from the [ACT Implementation Reports](https://www.w3.org/WAI/standards-guidelines/act/implementations/) page when ACT formats it into the common-looking report. See the [Equal Access Accessibility Checker](https://www.w3.org/WAI/standards-guidelines/act/implementations/equal-access/) linked from that page. Results from other test tools are also publicly available. Note the date in the report. Ignore the Checker version in the report until ACT fixes the issue.
+- The “official results” are publicly available a day later on the [ACT Implementation Reports](https://www.w3.org/WAI/standards-guidelines/act/implementations/) page when ACT formats it into the common-looking report. See the latest public [Equal Access Accessibility Checker ACT Implementation Report](https://www.w3.org/WAI/standards-guidelines/act/implementations/equal-access/) linked from that page. Results from other test tools are also publicly available. Note the _**date**_ in the report. Ignore the Checker version in the report until ACT fixes the issue.
+
+- Internal to IBM is a spreadsheet tracking the trends of the Checker's status of consistent implementation of the ACT rules.  See the [ACT Master 2024 Implementation trends](https://ibm.box.com/s/evec4kfixgzjw8tmghnr9f13xxw99e33) file for more information.
 
 ## Background for contributors
 
