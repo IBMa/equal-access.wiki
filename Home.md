@@ -31,7 +31,7 @@ Packages are available for integrating into your Continuous Integrations/Continu
 You might want to simply scan a set of pages. The Checker provides several approaches that will fit your environment and ecosystem to scan a set of pages once and then repeatedly scan the same set of pages or files.
 
 #### Command-line multi-scan
-Instead of using your browser’s DevTools Checker extension and manually scanning and storing each scan report, another way to scan multiple pages is via a command-line approach.
+In addition to using your browser’s DevTools Checker extension and manually scanning and storing each scan report, another way to scan multiple pages is via a command-line approach.
 The _**accessibility-checker**_ module provides a basic command-line utility that will allow scanning files, directories, and a list of URLs:
 1. Create a .txt file with path(s) to files, directories, or a list of URLs to be scanned [need link to boilerplate .txt file example]()
 2. Provide the npx achecker command the full path to your .txt file to be able to run the scan 
