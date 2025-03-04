@@ -41,6 +41,7 @@ The _**accessibility-checker**_ module provides a basic command-line utility tha
 
 #### Pro tip: 
 - To install and run npx, you don't need to install it separately as it comes bundled with [NPM](https://nodejs.org/en/download/); simply install the latest version of [Node.js](https://nodejs.org/en/download/), which includes npm and npx.
+- **batch-scan**: To scan a batch of local .html files, see the [batch-scan](https://github.com/IBMa/equal-access/tree/master/accessibility-checker/boilerplates/batch-scan) boilerplate in the repo as another approach.
  
 #### How to use Command-line multi-scan:
 - **Run**: to run a command with npx, type "npx <package-name> <arguments>" in your terminal (e.g. macOS or VSCode).
