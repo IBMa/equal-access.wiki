@@ -1,5 +1,9 @@
 ## Table of contents
 * [About](https://github.com/IBMa/equal-access/wiki)
+  * [Extensions](https://github.com/IBMa/equal-access/wiki)
+  * [Packages for CI/CD automation](https://github.com/IBMa/equal-access/wiki)
+  * [Scanning multiple pages](https://github.com/IBMa/equal-access/wiki)
+  * [Resources](https://github.com/IBMa/equal-access/wiki)
 
 ## Development Notes
 * Releases
