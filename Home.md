@@ -21,11 +21,37 @@ Packages are available for integrating into your Continuous Integrations/Continu
 - [Cypress plugin](https://www.npmjs.com/package/cypress-accessibility-checker)
 - [Java package](https://central.sonatype.com/artifact/com.ibm.able/accessibility-checker) on Maven 
 
-### Videos
+### How-to Videos
 * [Intro video](https://www.ibm.com/able/toolkit/tools#develop) - An introduction to the browser web developer tools extension and how to install it
 * [Focus view video](https://www.ibm.com/able/toolkit/tools#develop) - A demo of the ‘_Focus view_’ feature for unit testing
 * [Create reports video](https://www.ibm.com/able/toolkit/tools#develop) - A demo of how to create reports and scan multiple pages
 
+---
+### Scanning multiple pages
+You might want to simply scan a set of pages. The Checker provides several approaches that will fit your environment and ecosystem to scan a set of pages once and then repeatedly scan the same set of pages or files.
+
+#### Command-line multi-scan
+Instead of using your browser’s DevTools Checker extension and manually scanning and storing each scan report, another way to scan multiple pages is via a command-line approach.
+The _**accessibility-checker**_ module provides a basic command-line utility that will allow scanning files, directories, and a list of URLs:
+1. Create a .txt file with path(s) to files, directories, or a list of URLs to be scanned [need link to boilerplate .txt file example]()
+2. Provide the npx achecker command the full path to your .txt file to be able to run the scan 
+   - e.g., npx achecker path/to/your/file.txt 
+   - e.g., run from a macOS or VSCode terminal
+3. Run npx achecker
+
+#### Pro tip: 
+- To install and run npx, you don't need to install it separately as it comes bundled with [NPM](https://nodejs.org/en/download/); simply install the latest version of [Node.js](https://nodejs.org/en/download/), which includes npm and npx.
+ 
+#### How to use Command-line multi-scan:
+- **Run**: to run a command with npx, type "npx <package-name> <arguments>" in your terminal (e.g. macOS or VSCode).
+- **Functionality**: npx allows you to execute commands from npm packages without needing to install them globally.
+- **Output**: set your configuration to specify the format of your results. 
+
+#### Prerequisites for Command-line multi-scan
+1. Get a crawler to create a set of pages or list of URLs to be scanned (optional)
+2. Install [NodeJS and NPM](https://nodejs.org/en/download/) (new to NPM? read [about the NodeJS](https://www.npmjs.com/about) ecosystem)
+
+---
 ### Resources
 * See the _**Development notes**_, such as [key files](https://github.com/IBMa/equal-access/wiki/Key-files), [extension architecture](https://github.com/IBMa/equal-access/wiki/Accessibility-Checker-Extension-architecture-notes), and other resources.
 * [IBM Equal Access Toolkit](https://www.ibm.com/able/) - guidance for product managers, designers, developers, and testers.
