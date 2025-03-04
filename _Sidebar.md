@@ -2,8 +2,9 @@
 * [About](https://github.com/IBMa/equal-access/wiki)
   * [Extensions](https://github.com/IBMa/equal-access/wiki#extensions)
   * [Packages for CI/CD automation](https://github.com/IBMa/equal-access/wiki#extensions)
+  * [How-to videos](https://github.com/IBMa/equal-access/wiki#how-to-videos)
   * [Scanning multiple pages](https://github.com/IBMa/equal-access/wiki#scannin-multiple-pages)
-  * [Resources](https://github.com/IBMa/equal-access/wiki#resources)
+  * [Resources & support](https://github.com/IBMa/equal-access/wiki#resources)
 
 ## Development Notes
 * Releases
