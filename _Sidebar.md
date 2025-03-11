@@ -15,6 +15,7 @@
 * Engine
   * [Key files](https://github.com/IBMa/equal-access/wiki/Key-files)
   * [Style Guide for editing Checker Help, Messages, and ruleIDs](https://github.com/IBMa/equal-access/wiki/Style-Guide-for-editing--Checker-Help-and-Messages)
+  * [Updating, building, and testing Checker Rules & Help]()
 
 ## W3C ACT Implementation
 * [Overview](https://github.com/IBMa/equal-access/wiki/W3C-ACT-Implementation#overview---accessibility-conformance-testing-act)
