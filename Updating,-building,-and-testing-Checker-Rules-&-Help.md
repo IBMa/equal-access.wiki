@@ -1,0 +1,1 @@
+See [Updating, building, and testing Checker Rules & Help](https://ibm.box.com/s/gwnx0b4zm65aa4fz93s5eebd6bg16bd6) on Box@IBM
