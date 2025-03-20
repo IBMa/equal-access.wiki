@@ -53,6 +53,13 @@ The _accessibility-checker_ module provides a basic command-line utility that wi
 2. Install [NodeJS and NPM](https://nodejs.org/en/download/) (new to NPM? read [about the NodeJS](https://www.npmjs.com/about) ecosystem)
 
 ---
+
+### Automated testing in your pipeline
+
+By using a [boilerplate](https://github.com/IBMa/equal-access/tree/master/accessibility-checker/boilerplates), developers can focus on the unique aspects of their project rather than building automated accessibility testing in their pipeline from scratch.
+
+
+---
 ### Resources
 * See the _**Development notes**_, such as [key files](https://github.com/IBMa/equal-access/wiki/Key-files), [extension architecture](https://github.com/IBMa/equal-access/wiki/Accessibility-Checker-Extension-architecture-notes), and other resources.
 * [IBM Equal Access Toolkit](https://www.ibm.com/able/) - guidance for product managers, designers, developers, and testers.
