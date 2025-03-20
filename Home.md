@@ -35,21 +35,21 @@ In addition to using your browser’s DevTools Checker extension and manually sc
 The _accessibility-checker_ module provides a basic command-line utility that will allow scanning files, directories, and a list of URLs:
 1. Create a .txt file with a path to files, directories, or a list of URLs to be scanned [need link to boilerplate .txt file example]()
 2. Provide the npx achecker command the full path to your .txt file to be able to run the scan 
-   - e.g., npx achecker path/to/your/file.txt 
+   - e.g., `npx achecker path/to/your/file.txt` 
    - e.g., run from a macOS or VSCode terminal
-3. Run npx achecker
+3. Run `npx achecker`
 
 #### Pro tip: 
 - To install and run npx, you don't need to install it separately as it comes bundled with [NPM](https://nodejs.org/en/download/); simply install the latest version of [Node.js](https://nodejs.org/en/download/), which includes npm and npx.
 - **batch-scan**: To repeatedly scan a list of local .html files, see the [batch-scan](https://github.com/IBMa/equal-access/tree/master/accessibility-checker/boilerplates/batch-scan) boilerplate in the repo as another approach.
  
 #### How to use Command-line multi-scan:
-- **Run**: to run a command with npx, type "npx <package-name> <arguments>" in your terminal (e.g. macOS or VSCode).
+- **Run**: to run a command with npx, type `npx <package-name> <arguments>` in your terminal (e.g. macOS or VSCode).
 - **Functionality**: npx allows you to execute commands from npm packages without needing to install them globally.
 - **Output**: set your configuration to specify the format of your results. 
 
 #### Prerequisites for Command-line multi-scan
-1. Get a crawler to create a set of pages or list of URLs to be scanned (optional)
+1. Get and use a _crawler_ to create a set of pages automatically or manually create a list of URLs to be scanned
 2. Install [NodeJS and NPM](https://nodejs.org/en/download/) (new to NPM? read [about the NodeJS](https://www.npmjs.com/about) ecosystem)
 
 ---
