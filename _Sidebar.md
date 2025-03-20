@@ -4,6 +4,7 @@
   * [Packages for CI/CD automation](https://github.com/IBMa/equal-access/wiki#extensions)
   * [How-to videos](https://github.com/IBMa/equal-access/wiki#how-to-videos)
   * [Scanning multiple pages](https://github.com/IBMa/equal-access/wiki#scanning-multiple-pages)
+  * [Automated testing in your pipeline](https://github.com/IBMa/equal-access/wiki#automated-testing-in-your-pipeline)
   * [Resources & support](https://github.com/IBMa/equal-access/wiki#resources)
 
 ## Development Notes
