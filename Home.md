@@ -72,7 +72,8 @@ Setting up a baseline:
 The baseline feature allows a team to snapshot where they're at to prevent new issues from being introduced.
 This also allows a team to fail on `potential violations` or `Needs review` issues, but then continue their development process because they have stored those issues in the baseline. 
 The baseline issues were assessed and determined they were resolved or identified to be fixed later.
-See the following examples in the framework folders:
+
+See the following examples of validating automated accessibility testing results against stored baseline files:
 - [jest baselines](https://github.com/IBMa/equal-access/blob/master/accessibility-checker/boilerplates/jest/README.md)
 - [jest-selenium baselines](https://github.com/IBMa/equal-access/tree/master/accessibility-checker/boilerplates/jest-selenium)
 
