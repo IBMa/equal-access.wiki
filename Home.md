@@ -58,6 +58,23 @@ The _accessibility-checker_ module provides a basic command-line utility that wi
 
 By using a [boilerplate](https://github.com/IBMa/equal-access/tree/master/accessibility-checker/boilerplates), developers can focus on the unique aspects of their project rather than building automated accessibility testing in their pipeline from scratch.
 
+#### Baseline basics
+
+Aside from just performing accessibility scanning, the packages provide a framework to validate accessibility scan results against baseline files and/or simply failing their test cases based on the levels of violations found during the scan.
+
+Setting up a baseline:
+1. A scan was run that detected some issues.
+2. Some of the issues are resolved or identified to be fixed later.
+3. The next scan was run to detect the remaining previously known issues.
+4. The scan results are saved as a baseline of known issues.
+5. Future scans may ignore the known issues stored in the baseline and/or pause the development process because of newly introduced issues detected.
+ 
+The baseline feature allows a team to snapshot where they're at to prevent new issues from being introduced.
+This also allows a team to fail on `potential violations` or `Needs review` issues, but then continue their development process because they have stored those issues in the baseline. 
+The baseline issues were assessed and determined they were resolved or identified to be fixed later.
+See the following examples in the framework folders:
+- [jest baselines](https://github.com/IBMa/equal-access/blob/master/accessibility-checker/boilerplates/jest/README.md)
+- [selenium baselines](https://github.com/IBMa/equal-access/tree/master/accessibility-checker/boilerplates/jest-selenium)
 
 ---
 ### Resources
