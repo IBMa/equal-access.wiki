@@ -5,6 +5,7 @@
   * [How-to videos](https://github.com/IBMa/equal-access/wiki#how-to-videos)
   * [Scanning multiple pages](https://github.com/IBMa/equal-access/wiki#scanning-multiple-pages)
   * [Automated testing in your pipeline](https://github.com/IBMa/equal-access/wiki#automated-testing-in-your-pipeline)
+     * [Setting up a baseline](https://github.com/IBMa/equal-access/wiki#baseline-basics)
   * [Resources & support](https://github.com/IBMa/equal-access/wiki#resources)
 
 ## Development Notes
