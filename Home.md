@@ -74,7 +74,7 @@ This also allows a team to fail on `potential violations` or `Needs review` issu
 The baseline issues were assessed and determined they were resolved or identified to be fixed later.
 See the following examples in the framework folders:
 - [jest baselines](https://github.com/IBMa/equal-access/blob/master/accessibility-checker/boilerplates/jest/README.md)
-- [selenium baselines](https://github.com/IBMa/equal-access/tree/master/accessibility-checker/boilerplates/jest-selenium)
+- [jest-selenium baselines](https://github.com/IBMa/equal-access/tree/master/accessibility-checker/boilerplates/jest-selenium)
 
 ---
 ### Resources
