@@ -1,7 +1,7 @@
 ## Table of contents
 * [About](https://github.com/IBMa/equal-access/wiki)
   * [Extensions](https://github.com/IBMa/equal-access/wiki#extensions)
-  * [Packages for CI/CD automation](https://github.com/IBMa/equal-access/wiki#extensions)
+  * [Packages for CI/CD automation](https://github.com/IBMa/equal-access/wiki#packages-for-test-automation)
   * [How-to videos](https://github.com/IBMa/equal-access/wiki#how-to-videos)
   * [Scanning multiple pages](https://github.com/IBMa/equal-access/wiki#scanning-multiple-pages)
   * [Automated testing in your pipeline](https://github.com/IBMa/equal-access/wiki#automated-testing-in-your-pipeline)
