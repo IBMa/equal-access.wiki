@@ -4,8 +4,10 @@
     * [How-to videos](https://github.com/IBMa/equal-access/wiki#how-to-videos)
   * [Packages for CI/CD automation](https://github.com/IBMa/equal-access/wiki#packages-for-test-automation)
     * [Automated testing in your pipeline](https://github.com/IBMa/equal-access/wiki#automated-testing-in-your-pipeline)
-     * [Setting up a baseline](https://github.com/IBMa/equal-access/wiki#baseline-basics)
+      * [Setting up a baseline](https://github.com/IBMa/equal-access/wiki#baseline-basics)
   * [Scanning multiple pages](https://github.com/IBMa/equal-access/wiki#scanning-multiple-pages)
+    * [Browser extension multi-scan](https://github.com/IBMa/equal-access/wiki#browser-extension-multi-scan)
+    * [Command-line multi-scan](https://github.com/IBMa/equal-access/wiki#command-line-multi-scan)
   * [Resources & support](https://github.com/IBMa/equal-access/wiki#resources)
 
 ## Development Notes
