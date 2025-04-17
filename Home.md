@@ -53,7 +53,7 @@ See the following examples of validating automated accessibility testing results
 
 ---
 ## Scanning multiple pages
-You might want to simply scan a set of pages. The Checker provides several approaches that will fit your environment and ecosystem to scan a set of pages once and then repeatedly scan the same set of pages or files, save, and compare results.
+You might want to simply scan a set of pages. The Checker provides several approaches that will fit your environment and ecosystem to scan a set of pages once and then repeatedly scan the same set of pages or files and compare results.
 
 ### Browser extension multi-scan
 Combine up to 50 scans into a single Microsoft Excel XLS spreadsheet report.
