@@ -65,7 +65,7 @@ You can use your browser’s DevTools [Checker extension](https://github.com/IBM
 Checker users scan after navigating through their web pages or application, changing dynamic content with end-user input or scripting, and after loading additional pages.
 Remember to _Start storing scans_ automatically and press the _Scan_ button on each desired state of the page(s).
 The details include the _Type_ of issue, such as _Violation_, _Needs review_, or _Recommendation_, and a robust listing the _WCAG Success Criteria_, _Element_, _Xpath_, _Toolkit's Pace of progression level_, and a link to _Help_ to learn _What to do_.
-See the User guide, (link to Help when installed in Chrome - `chrome-extension://jjfgfnmpbokgcdcjjfdifcelbhenfpbm/usingAC.html#t_multi_scan_report`).
+See the User guide, link to Help when installed in Chrome: `chrome-extension://jjfgfnmpbokgcdcjjfdifcelbhenfpbm/usingAC.html#t_multi_scan_report`.
 
 ### Command-line multi-scan
 In addition to using your browser’s Checker extension and manually scanning and storing each scan report, another way to scan multiple pages is via a command-line approach.
