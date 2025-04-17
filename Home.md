@@ -58,7 +58,7 @@ See the following examples of validating automated accessibility testing results
 You might want to simply scan a set of pages. The Checker provides several approaches that will fit your environment and ecosystem to scan a set of pages once and then repeatedly scan the same set of pages or files and compare results.
 
 ### Browser extension multi-scan
-Combine up to 50 scans into a single Microsoft Excel XLS spreadsheet report.
+Start storing scans automatically to combine up to 50 scans into a single Microsoft Excel XLS spreadsheet report.
 The multi-scan report identifies common issues across pages and states.
 
 You can use your browser’s DevTools [Checker extension](https://github.com/IBMa/equal-access/wiki#extensions) to manually scan and store each scan report.
