@@ -30,7 +30,9 @@ Packages are available for integrating into your Continuous Integrations/Continu
 ### Automated testing in your pipeline
 
 By using a [boilerplate, Node developers](https://github.com/IBMa/equal-access/tree/master/accessibility-checker/boilerplates) can focus on the unique aspects of their project rather than building automated accessibility testing in their pipeline from scratch. 
-- [Java boilerplate](https://github.com/IBMa/equal-access/tree/master/java-accessibility-checker/boilerplates) is also available for the Java package.
+- [Java boilerplate](https://github.com/IBMa/equal-access/tree/master/java-accessibility-checker/boilerplates): Available for the Java package.
+- [batch-scan](https://github.com/IBMa/equal-access/blob/master/accessibility-checker/boilerplates/batch-scan): Example usage of scanning a list (batch) of .html files. 
+- [accessibility-checker boilerplates](https://github.com/IBMa/equal-access/tree/master/accessibility-checker/boilerplates): Folder with a series of boilerplates created. 
 
 #### Baseline basics
 
