@@ -44,7 +44,10 @@ Setting up a baseline:
 3. The next scan was run to detect the remaining previously known issues.
 4. The scan results are saved as a baseline of known issues.
 5. Future scans may ignore the known issues stored in the baseline and/or pause the development process because of newly introduced issues detected.
- 
+
+The configuration for the scanner lets you specify where the scan results are stored. The default is the "results" folder from wherever you run from. 
+Those scan results files in json format can be used as the baselines.
+
 The baseline feature allows a team to snapshot where they're at to prevent new issues from being introduced.
 This also allows a team to fail on `potential violations` or `Needs review` issues, but then continue their development process because they have stored those issues in the baseline. 
 The baseline issues were assessed and determined they were resolved or identified to be fixed later.
