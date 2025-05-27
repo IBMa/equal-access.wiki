@@ -53,9 +53,9 @@ This also allows a team to fail on previously known `potential violations` or `N
 The baseline issues were assessed and determined they were resolved or identified to be fixed later.
 
 See the following examples of validating automated accessibility testing results against stored baseline files:
-- [jest baseline](https://github.com/IBMa/equal-access/tree/main-4.x/accessibility-checker/boilerplates/jest)
-- [jest-customRS baseline](https://github.com/IBMa/equal-access/tree/main-4.x/accessibility-checker/boilerplates/jest-customRS)
-- [jest-selenium baselines](https://github.com/IBMa/equal-access/tree/main-4.x/accessibility-checker/boilerplates/jest-selenium)
+- [jest with a baseline](https://github.com/IBMa/equal-access/tree/main-4.x/accessibility-checker/boilerplates/jest)
+- [jest-customRS with a baseline](https://github.com/IBMa/equal-access/tree/main-4.x/accessibility-checker/boilerplates/jest-customRS)
+- [jest-selenium with a baseline](https://github.com/IBMa/equal-access/tree/main-4.x/accessibility-checker/boilerplates/jest-selenium)
 
 ---
 ## Scanning multiple pages
