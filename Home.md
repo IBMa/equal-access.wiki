@@ -29,7 +29,7 @@ Packages are available for integrating into your Continuous Integrations/Continu
 
 ### Automated testing in your pipeline
 
-By using a [boilerplate, Node developers](https://github.com/IBMa/equal-access/tree/master/accessibility-checker/boilerplates) can focus on the unique aspects of their project rather than building automated accessibility testing in their pipeline from scratch. 
+By using a [boilerplate, Node developers](https://github.com/IBMa/equal-access/tree/main-4.x/accessibility-checker/boilerplates) can focus on the unique aspects of their project rather than building automated accessibility testing in their pipeline from scratch. 
 - [Java boilerplate](https://github.com/IBMa/equal-access/tree/main-4.x/java-accessibility-checker/boilerplates): Available for the Java package.
 - [batch-scan](https://github.com/IBMa/equal-access/blob/main-4.x/accessibility-checker/boilerplates/batch-scan): Example usage of scanning a list (batch) of .html files. 
 - [accessibility-checker boilerplates](https://github.com/IBMa/equal-access/tree/main-4.x/accessibility-checker/boilerplates): Folder with a series of boilerplates created. 
@@ -82,7 +82,7 @@ The _accessibility-checker_ module provides a basic command-line utility that wi
 
 #### Pro tip: 
 - To install and run npx, you don't need to install it separately as it comes bundled with [NPM](https://nodejs.org/en/download/); simply install the latest version of [Node.js](https://nodejs.org/en/download/), which includes npm and npx.
-- **batch-scan**: To repeatedly scan a list of local .html files, see the [batch-scan](https://github.com/IBMa/equal-access/tree/master/accessibility-checker/boilerplates/batch-scan) boilerplate in the repo as another approach.
+- **batch-scan**: To repeatedly scan a list of local .html files, see the [batch-scan](https://github.com/IBMa/equal-access/tree/main-4.x/accessibility-checker/boilerplates/batch-scan) boilerplate in the repo as another approach.
  
 #### How to use Command-line multi-scan:
 - **Run**: to run a command with npx, type `npx <package-name> <arguments>` in your terminal (e.g. macOS or VSCode).
@@ -102,7 +102,7 @@ The _accessibility-checker_ module provides a basic command-line utility that wi
   
 #### Support
 * [**_Submit a Git issue_**](https://github.com/IBMa/equal-access/issues/new/choose)
-* [**_Quick guide_**](https://github.com/IBMa/equal-access/blob/master/accessibility-checker-extension/src/ts/docs/QuickGuideACApp.tsx) (available to users once installed)
-* [**_User guide_**](https://github.com/IBMa/equal-access/blob/master/accessibility-checker-extension/src/ts/docs/UsingACApp.tsx) more in-depth (available to users once installed)
+* [**_Quick guide_**](https://github.com/IBMa/equal-access/blob/main-4.x/accessibility-checker-extension/src/ts/docs/QuickGuideACApp.tsx) (available to users once installed)
+* [**_User guide_**](https://github.com/IBMa/equal-access/blob/main-4.x/accessibility-checker-extension/src/ts/docs/UsingACApp.tsx) more in-depth (available to users once installed)
 * [Internal IBM - Slack channel #accessibility-at-ibm](https://ibm-cio.slack.com/archives/accessibility-at-ibm) provides internal support
 * [Private IBM - Squad channel #ibma-squad-2](https://ibm-studios.slack.com/archives/GSGN38DQE) for squad discussions
